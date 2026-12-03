@@ -65,10 +65,6 @@
 
       <!-- Action Buttons -->
       <div class="header-actions">
-        <a href="assets/docs/MS-Jameel-Sons-Company-Profile.pdf" download class="btn btn-outline btn-sm" title="Download Official Company Profile PDF">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-          <span>PDF Profile</span>
-        </a>
         <button class="btn btn-primary btn-sm btn-quote open-rfq-modal" data-category="General Inquiry">
           <span>Request Quote</span>
         </button>
@@ -278,6 +274,8 @@
         </div>
 
         <!-- Catalog Controls: Search & Tabs -->
+        <p class="catalog-availability">Request a quote to confirm product availability, specifications, and pack sizes.</p>
+
         <div class="catalog-controls">
           <div class="catalog-search-wrap">
             <svg class="search-icon-svg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
@@ -285,7 +283,7 @@
           </div>
 
           <div class="filter-tabs">
-            <button class="filter-btn active" data-filter="all">All Solutions (6)</button>
+            <button class="filter-btn active" data-filter="all">All Solutions (12)</button>
             <button class="filter-btn" data-filter="pharma">Pharmaceuticals &amp; Medicines</button>
             <button class="filter-btn" data-filter="lab">Laboratory &amp; Diagnostics</button>
             <button class="filter-btn" data-filter="disposables">Surgical Disposables</button>
@@ -442,6 +440,113 @@
             </div>
           </article>
 
+
+          <article class="product-card" data-category="lab">
+            <div class="product-img-box">
+              <img src="assets/images/lab-diagnostics.jpg" alt="Laboratory supplies" loading="lazy">
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Specimen Collection &amp; Handling</h3>
+              <ul class="product-item-bullets">
+                <li>Specimen containers</li>
+                <li>Transport swabs</li>
+                <li>Microscope slides &amp; cover slips</li>
+                <li>Pipette tips</li>
+              </ul>
+              <div class="product-footer">
+                <button class="btn btn-outline btn-sm open-rfq-modal" data-product="Specimen Collection &amp; Handling" data-category="lab">Inquire Quote</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="disposables">
+            <div class="product-img-box">
+              <img src="assets/images/surgical-disposables.jpg" alt="Surgical supplies" loading="lazy">
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Wound Care &amp; Dressings</h3>
+              <ul class="product-item-bullets">
+                <li>Sterile gauze swabs</li>
+                <li>Non-adherent dressings</li>
+                <li>Elastic crepe bandages</li>
+                <li>Medical adhesive tape</li>
+              </ul>
+              <div class="product-footer">
+                <button class="btn btn-outline btn-sm open-rfq-modal" data-product="Wound Care &amp; Dressings" data-category="disposables">Inquire Quote</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="disposables">
+            <div class="product-img-box">
+              <img src="assets/images/surgical-disposables.jpg" alt="Surgical supplies" loading="lazy">
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">IV Therapy &amp; Infusion Accessories</h3>
+              <ul class="product-item-bullets">
+                <li>IV extension lines</li>
+                <li>Three-way stopcocks</li>
+                <li>Needle-free connectors</li>
+                <li>IV fixation dressings</li>
+              </ul>
+              <div class="product-footer">
+                <button class="btn btn-outline btn-sm open-rfq-modal" data-product="IV Therapy &amp; Infusion Accessories" data-category="disposables">Inquire Quote</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="general">
+            <div class="product-img-box">
+              <img src="assets/images/general-supplies.jpg" alt="Hospital supplies" loading="lazy">
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Respiratory &amp; Oxygen Supplies</h3>
+              <ul class="product-item-bullets">
+                <li>Nasal oxygen cannulas</li>
+                <li>Oxygen masks</li>
+                <li>Nebulizer kits</li>
+                <li>Suction catheters</li>
+              </ul>
+              <div class="product-footer">
+                <button class="btn btn-outline btn-sm open-rfq-modal" data-product="Respiratory &amp; Oxygen Supplies" data-category="general">Inquire Quote</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cardiac">
+            <div class="product-img-box">
+              <img src="assets/images/cardiac-care.jpg" alt="Cardiac care" loading="lazy">
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">ECG &amp; Patient Monitoring Supplies</h3>
+              <ul class="product-item-bullets">
+                <li>Disposable ECG electrodes</li>
+                <li>ECG recording paper</li>
+                <li>Pulse oximeter sensors</li>
+              </ul>
+              <div class="product-footer">
+                <button class="btn btn-outline btn-sm open-rfq-modal" data-product="ECG &amp; Patient Monitoring Supplies" data-category="cardiac">Inquire Quote</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="ppe">
+            <div class="product-img-box">
+              <img src="assets/images/hospital-ppe.jpg" alt="Hospital protective equipment" loading="lazy">
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Infection Control &amp; Waste Handling</h3>
+              <ul class="product-item-bullets">
+                <li>Sharps containers</li>
+                <li>Clinical waste bags</li>
+                <li>Disposable isolation aprons</li>
+                <li>Surface disinfectant wipes</li>
+              </ul>
+              <div class="product-footer">
+                <button class="btn btn-outline btn-sm open-rfq-modal" data-product="Infection Control &amp; Waste Handling" data-category="ppe">Inquire Quote</button>
+              </div>
+            </div>
+          </article>
         </div>
 
         <div id="catalogEmpty" style="display: none; text-align: center; padding: 3rem 1rem; color: #64748B;">
@@ -591,25 +696,6 @@
           <div class="reach-img-wrap">
             <img src="assets/images/hospital-network.jpg" alt="Healthcare hospitals network across Pakistan" loading="lazy">
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Download Official Profile PDF Section -->
-    <section class="container">
-      <div class="download-section">
-        <div class="download-text">
-          <span style="font-size:0.8125rem; font-weight:700; color:#0D9488; letter-spacing:1px; text-transform:uppercase;">OFFICIAL CORPORATE DOCUMENT</span>
-          <h3>Download Our Complete Company Profile</h3>
-          <p>
-            Access our official PDF documentation for hospital procurement boards, vendor pre-qualification committees, and institutional tender submissions.
-          </p>
-        </div>
-        <div>
-          <a href="assets/docs/MS-Jameel-Sons-Company-Profile.pdf" download class="btn btn-primary btn-lg" style="white-space: nowrap;">
-            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-            <span>Download PDF Profile (380 KB)</span>
-          </a>
         </div>
       </div>
     </section>
@@ -868,7 +954,6 @@
           <a href="#leadership" class="footer-link">Leadership &amp; Founder</a>
           <a href="#strengths" class="footer-link">Our Strengths</a>
           <a href="#workflow" class="footer-link">How We Work</a>
-          <a href="assets/docs/MS-Jameel-Sons-Company-Profile.pdf" download class="footer-link">Download PDF Profile</a>
         </div>
       </div>
 
@@ -954,12 +1039,12 @@
         <div class="form-group">
           <label class="form-label">Category of Interest</label>
           <select name="category" id="modalCategory" class="form-select">
-            <option value="Medical &amp; Surgical Disposables">Medical &amp; Surgical Disposables</option>
-            <option value="Pharmaceuticals &amp; Medicines">Pharmaceuticals &amp; Medicines</option>
-            <option value="Laboratory &amp; Diagnostic Supplies">Laboratory &amp; Diagnostic Supplies</option>
-            <option value="Hospital PPE &amp; Infection Control">Hospital PPE &amp; Infection Control</option>
-            <option value="Cardiac Surgery &amp; Disposables">Cardiac Surgery &amp; Disposables</option>
-            <option value="General Hospital Supplies">General Hospital Supplies</option>
+            <option data-category="disposables" value="Medical &amp; Surgical Disposables">Medical &amp; Surgical Disposables</option>
+            <option data-category="pharma" value="Pharmaceuticals &amp; Medicines">Pharmaceuticals &amp; Medicines</option>
+            <option data-category="lab" value="Laboratory &amp; Diagnostic Supplies">Laboratory &amp; Diagnostic Supplies</option>
+            <option data-category="ppe" value="Hospital PPE &amp; Infection Control">Hospital PPE &amp; Infection Control</option>
+            <option data-category="cardiac" value="Cardiac Surgery &amp; Disposables">Cardiac Surgery &amp; Disposables</option>
+            <option data-category="general" value="General Hospital Supplies">General Hospital Supplies</option>
             <option value="General Inquiry">General Inquiry / Bulk Tender</option>
           </select>
         </div>

@@ -29,7 +29,6 @@ The website is engineered with modern semantic HTML5, high-performance modular C
    - **Specialised High-Demand Care Categories**: In-depth spotlight on Hospital PPE, Surgical Disposables, Cardiac Care, and Clinical Medicines.
    - **Strengths & Workflow**: 4-step supply chain methodology (01 Understand Needs, 02 Coordinate Supply, 03 Support Customers, 04 Build Trust) and core competitive strengths.
    - **Reach Across Pakistan**: Showcase of the 50+ hospital distribution network.
-   - **Direct PDF Profile Download**: 1-click download of the complete 380 KB company profile PDF.
    - **Interactive RFQ & Bulk Requisition Engine**: Instant WhatsApp formatted quote generator (`wa.me/923114278650`) and email submission fallback.
    - **Contact & Multan Distribution Center**: Phone (`0311-4278650`), Email (`msjameelsons@gmail.com`), embedded Google Map, and 24/7 emergency ICU/OT support guidelines.
 
@@ -50,7 +49,6 @@ ms-jameel-sons-website/
     ├── js/
     │   └── main.js              # Live search, filters, counters, WhatsApp RFQ generator
     ├── docs/
-    │   └── MS-Jameel-Sons-Company-Profile.pdf # Official PDF documentation
     └── images/
         ├── logo.svg             # Primary brand SVG logo
         ├── favicon.svg          # Favicon icon

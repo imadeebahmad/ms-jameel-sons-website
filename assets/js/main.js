@@ -139,7 +139,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const openModal = (productName = '', category = '') => {
     if (!modalOverlay) return;
     if (category && modalProductSelect) {
-      modalProductSelect.value = category;
+      const matchingOption = Array.from(modalProductSelect.options).find(
+        option => option.dataset.category === category || option.value === category
+      );
+      if (matchingOption) modalProductSelect.value = matchingOption.value;
     }
     if (productName && modalNotes) {
       modalNotes.value = `Institutional Inquiry regarding: ${productName}\nPlease provide detailed specifications and institutional quotation.`;

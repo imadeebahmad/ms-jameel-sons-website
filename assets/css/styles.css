@@ -789,6 +789,11 @@ ul, ol {
 }
 
 /* --- Interactive Product Catalog (PDF Page 3 & 4) --- */
+.catalog-availability {
+  margin-bottom: 1rem;
+  color: var(--color-text-light);
+}
+
 .catalog-controls {
   display: flex;
   flex-direction: column;
@@ -1198,7 +1203,7 @@ ul, ol {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
 
-/* --- Download Official Profile PDF Card --- */
+/* --- Institutional Procurement Callout --- */
 .download-section {
   background: linear-gradient(135deg, #F0FDF4 0%, #ECFDF5 50%, #F0F9FF 100%);
   border: 2px dashed var(--color-brand-teal-light);
